@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sara Cortés Hernández · Nutrióloga</title>
+    <meta
+      name="description"
+      content="Consulta nutricional con enfoque clínico y humano. Planes realistas, educación alimentaria y acompañamiento."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,650&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-sand-50 text-ink-950 font-body antialiased selection:bg-leaf-600/20 selection:text-ink-950">
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:top-4 focus:left-4 focus:rounded-full focus:bg-ink-950 focus:px-4 focus:py-2 focus:text-sand-50"
+    >
+      Saltar al contenido
+    </a>
+
+    <header class="fixed inset-x-0 top-0 z-40 transition-all duration-400 ease-out-expo" id="main-header">
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-sand-50/95 via-sand-50/80 to-sand-50/0 backdrop-blur-md transition-opacity duration-300" id="header-bg"></div>
+      <nav class="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4">
+        <a href="#inicio" class="group flex items-center gap-3 hover-lift z-50">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-leaf-600/10 ring-1 ring-leaf-600/20 transition-transform group-hover:scale-105">
+            <span class="font-display text-sm font-[650] text-leaf-700">SC</span>
+          </div>
+          <div>
+            <span
+              class="font-display text-lg tracking-tight text-ink-950 group-hover:text-leaf-700 transition-colors duration-250"
+              data-env-text="NUTRI_NAME"
+            >
+              Sara Cortés Hernández
+            </span>
+            <span class="hidden text-xs text-ink-700/80 sm:block">Nutrición clínica</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden items-center gap-4 md:flex">
+          <div class="flex items-center gap-6 mr-2 rounded-full bg-white/50 px-6 py-2.5 ring-1 ring-ink-950/5 shadow-sm backdrop-blur-sm">
+            <a href="#servicios" class="text-sm font-medium text-ink-700/90 transition-all duration-250 hover:text-leaf-700">
+              Servicios
+            </a>
+            <a href="#proceso" class="text-sm font-medium text-ink-700/90 transition-all duration-250 hover:text-leaf-700">
+              Proceso
+            </a>
+            <a href="#contacto" class="text-sm font-medium text-ink-700/90 transition-all duration-250 hover:text-leaf-700">
+              Contacto
+            </a>
+          </div>
+
+          <a
+            id="cta-header"
+            class="btn-premium-primary group shadow-sm hover:shadow-md px-4 py-2.5 text-xs sm:px-6 sm:py-3 sm:text-sm"
+            data-env-href="BOOKING_URL"
+            href="#contacto"
+          >
+            <span>Agendar</span>
+            <svg class="ml-2 h-4 w-4 transition-transform duration-250 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button 
+          id="mobile-menu-btn" 
+          class="group relative z-50 ml-auto flex h-10 w-10 items-center justify-center rounded-full bg-white/50 ring-1 ring-ink-950/5 backdrop-blur-sm transition-all hover:bg-white md:hidden"
+          aria-label="Abrir menú"
+        >
+          <div class="flex w-4 flex-col gap-1.5 transition-all duration-300">
+            <span class="h-[2px] w-full rounded-full bg-ink-950 transition-all duration-300 origin-center" id="line-1"></span>
+            <span class="h-[2px] w-full rounded-full bg-ink-950 transition-all duration-300 origin-center" id="line-2"></span>
+          </div>
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Dropdown -->
+      <div id="mobile-menu" class="absolute inset-x-0 top-full flex flex-col gap-4 border-b border-ink-950/10 bg-sand-50/95 px-6 pb-8 pt-4 backdrop-blur-xl transition-all duration-400 ease-out-expo opacity-0 invisible -translate-y-4 md:hidden shadow-soft">
+        <a href="#servicios" class="mobile-link text-lg font-medium text-ink-950 transition-colors hover:text-leaf-700">
+          Servicios
+        </a>
+        <a href="#proceso" class="mobile-link text-lg font-medium text-ink-950 transition-colors hover:text-leaf-700">
+          Proceso
+        </a>
+        <a href="#contacto" class="mobile-link text-lg font-medium text-ink-950 transition-colors hover:text-leaf-700">
+          Contacto
+        </a>
+        
+        <div class="mt-4 pt-6 border-t border-ink-950/10">
+          <a
+            class="mobile-link btn-premium-primary group w-full justify-center"
+            data-env-href="BOOKING_URL"
+            href="#contacto"
+          >
+            <span>Agendar cita ahora</span>
+            <svg class="ml-2 h-4 w-4 transition-transform duration-250 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section id="inicio" class="relative min-h-[90svh] overflow-hidden pt-14 sm:pt-16">
+        <div class="absolute inset-0">
+          <img
+            id="hero-image"
+            class="photo-hero-pro h-full w-full object-cover transition-transform duration-[8000ms] ease-out hover:scale-105"
+            alt="Mujer nutrióloga en consultorio, luz cálida y ambiente clínico"
+            data-env-src="HERO_IMAGE_URL"
+            src="/sara.jpg"
+          />
+          <div class="overlay-premium absolute inset-0"></div>
+          <div class="face-light-soft absolute inset-0"></div>
+          <div class="photo-tint-soft absolute inset-0"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-sand-50/95 via-sand-50/40 to-transparent"></div>
+          <div class="absolute inset-0 bg-[radial-gradient(80%_50%_at_70%_15%,rgba(177,89,128,0.22),transparent_55%)]"></div>
+          <div class="grain absolute inset-0 opacity-[0.12] mix-blend-multiply"></div>
+        </div>
+
+        <div class="relative mx-auto flex max-w-6xl flex-col justify-end px-4 pb-12 pt-12 sm:px-6 md:pb-20">
+          <div class="max-w-2xl">
+            <div
+              class="inline-flex items-center gap-2 rounded-full bg-sand-50/80 px-3 py-2 text-[11px] font-medium text-ink-800/90 ring-1 ring-ink-950/10 backdrop-blur-md sm:gap-3 sm:px-5 sm:py-2.5 sm:text-xs"
+              style="animation-delay: 40ms"
+              data-animate="rise"
+            >
+              <span class="flex h-2 w-2 rounded-full bg-leaf-600 animate-pulse"></span>
+              Atención personalizada · Educación alimentaria · Planes realistas
+            </div>
+
+            <h1
+              class="mt-5 font-display text-3xl font-[650] leading-[1.04] tracking-tighter text-ink-950 sm:mt-6 sm:text-5xl md:text-6xl lg:text-7xl"
+              style="animation-delay: 140ms"
+              data-animate="rise"
+            >
+              Nutrición clínica,
+              <span class="bg-gradient-to-r from-leaf-600 to-berry-600 bg-clip-text text-transparent">sin extremos.</span>
+            </h1>
+
+            <p
+              class="mt-4 max-w-prose text-base leading-relaxed text-ink-800/90 sm:mt-5 sm:text-lg md:text-xl"
+              style="animation-delay: 220ms"
+              data-animate="rise"
+            >
+              Te acompaño a construir hábitos sostenibles: objetivos claros, seguimiento cercano y herramientas para
+              comer mejor en tu vida real.
+            </p>
+
+            <div
+              class="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:gap-4"
+              style="animation-delay: 300ms"
+              data-animate="rise"
+            >
+              <a
+                id="cta-primary"
+                class="btn-premium-primary group hover-glow w-full sm:w-auto"
+                data-env-href="WHATSAPP_URL"
+                href="#contacto"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <svg class="mr-2 h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.04 22l5.25-1.38c1.45.79 3.08 1.21 4.75 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2.04 12.04 2zM12 18.5c-1.4 0-2.75-.45-3.88-1.28l-2.8.74.75-2.73c-.91-1.08-1.42-2.44-1.42-3.83 0-3.85 3.15-7 7-7s7 3.15 7 7-3.15 7-7 7z"/>
+                </svg>
+                Escribir por WhatsApp
+              </a>
+              <a
+                id="cta-secondary"
+                class="btn-premium-secondary group w-full sm:w-auto"
+                data-env-href="BOOKING_URL"
+                href="#contacto"
+              >
+                <svg class="mr-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+                Ver disponibilidad
+              </a>
+            </div>
+
+            <div
+              class="mt-10 grid grid-cols-1 gap-5 border-t border-ink-950/10 pt-6 sm:mt-12 sm:grid-cols-2 sm:gap-6 sm:pt-8 lg:grid-cols-4"
+              style="animation-delay: 380ms"
+              data-animate="rise"
+            >
+              <div class="group">
+                <p class="text-xs font-medium text-ink-700/80 uppercase tracking-wider">Enfoque</p>
+                <p class="mt-2 text-base font-semibold text-ink-950 group-hover:text-leaf-700 transition-colors">Clínico y humano</p>
+              </div>
+              <div class="group">
+                <p class="text-xs font-medium text-ink-700/80 uppercase tracking-wider">Formato</p>
+                <p class="mt-2 text-base font-semibold text-ink-950 group-hover:text-leaf-700 transition-colors" data-env-text="MODALITY">Presencial · En línea</p>
+              </div>
+              <div class="group">
+                <p class="text-xs font-medium text-ink-700/80 uppercase tracking-wider">Plan</p>
+                <p class="mt-2 text-base font-semibold text-ink-950 group-hover:text-leaf-700 transition-colors">Flexible</p>
+              </div>
+              <div class="group">
+                <p class="text-xs font-medium text-ink-700/80 uppercase tracking-wider">Seguimiento</p>
+                <p class="mt-2 text-base font-semibold text-ink-950 group-hover:text-leaf-700 transition-colors">Estrategia + hábitos</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+        <div class="grid gap-10 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-5">
+            <h2 class="font-display text-3xl font-[650] tracking-tightish text-ink-950 sm:text-4xl">
+              Un plan que se adapta a ti.
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-ink-900/80">
+              Trabajo contigo desde la evidencia, pero también desde el contexto: horarios, preferencias, presupuesto,
+              cultura alimentaria y emociones.
+            </p>
+            <div class="mt-8 flex gap-3">
+              <div class="h-10 w-10 rounded-full bg-leaf-600/15 ring-1 ring-leaf-600/20"></div>
+              <div>
+                <p class="text-sm font-semibold text-ink-950">Sara Cortés Hernández</p>
+                <p class="text-sm text-ink-900/70" data-env-text="CREDENTIALS">
+                  Lic. en Nutrición · Educación alimentaria · Consulta clínica
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-7">
+            <div class="space-y-8 border-t border-ink-950/10 pt-6 md:border-t-0 md:border-l md:pt-0 md:pl-10">
+              <div class="flex items-start gap-4">
+                <div class="mt-1 h-3 w-3 rounded-full bg-berry-600"></div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Sin listas imposibles</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Menús prácticos, sustituciones claras y estrategias para comer fuera sin culpa.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="mt-1 h-3 w-3 rounded-full bg-leaf-600"></div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Progreso medible</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Objetivos por etapas, indicadores que sí importan y ajustes con base en tu respuesta.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="mt-1 h-3 w-3 rounded-full bg-ink-950"></div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Acompañamiento real</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Seguimiento entre consultas (según tu paquete) para resolver dudas y sostener el hábito.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicios" class="bg-gradient-to-br from-sand-100/70 via-sand-50/50 to-leaf-50/30">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16 md:py-24">
+          <div class="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+            <div class="max-w-2xl">
+              <h2 class="font-display text-3xl font-[650] tracking-tighter text-ink-950 sm:text-4xl lg:text-5xl">
+                Servicios
+              </h2>
+              <p class="mt-3 text-base leading-relaxed text-ink-800/90 sm:mt-4 sm:text-lg">
+                Selecciona el objetivo y armamos un plan claro. Si no estás segura(o), lo definimos juntos en la primera
+                consulta.
+              </p>
+            </div>
+            <a
+              class="btn-premium-primary group w-full sm:w-auto"
+              href="#contacto"
+            >
+              <span>Cotizar / Agendar</span>
+              <svg class="ml-2 h-4 w-4 transition-transform duration-250 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="mt-10 grid gap-8 sm:mt-12 md:mt-16 md:grid-cols-12 md:gap-12">
+            <div class="md:col-span-5">
+              <div class="group relative overflow-hidden rounded-3xl shadow-premium hover:shadow-premium-card transition-all duration-500">
+                <img
+                  class="photo-service-pro h-[320px] w-full object-cover transition-transform duration-700 group-hover:scale-105 sm:h-[380px] md:h-[480px]"
+                  alt="Mesa con alimentos frescos, libreta y cinta métrica"
+                  data-env-src="SECOND_IMAGE_URL"
+                  src="https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=Fotograf%C3%ADa%20realista%20editorial%20de%20una%20mesa%20minimalista%20con%20alimentos%20frescos%20coloridos%20%28frutas%2C%20verduras%2C%20granos%29%2C%20una%20libreta%20de%20notas%2C%20l%C3%A1piz%20y%20una%20cinta%20m%C3%A9trica%20sutil%2C%20luz%20natural%20c%C3%A1lida%2C%20estilo%20limpio%20y%20premium%2C%20sin%20texto%2C%20alta%20calidad&image_size=portrait_16_9"
+                />
+                <div class="photo-tint-soft absolute inset-0"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-950/62 via-ink-950/24 to-transparent"></div>
+                <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8">
+                  <p class="text-sm font-medium text-sand-50/90">Consulta inicial</p>
+                  <p class="mt-1 font-display text-2xl font-[650] tracking-tightish text-sand-50 sm:mt-2 sm:text-3xl">Primera cita</p>
+                  <p class="mt-2 text-sm leading-relaxed text-sand-50/90 sm:mt-3 sm:text-base">
+                    Historia clínica + objetivos + plan inicial. Saldrás con claridad y pasos accionables.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-7">
+              <div class="space-y-12">
+                <div class="grid gap-8 sm:grid-cols-2">
+                  <div class="group card-elegant hover-lift p-5 sm:p-6 md:p-8">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-full bg-leaf-100 ring-1 ring-leaf-200 mb-4">
+                      <svg class="h-6 w-6 text-leaf-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
+                      </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-ink-950 group-hover:text-leaf-700 transition-colors">Control de peso</h3>
+                    <p class="mt-2 text-base leading-relaxed text-ink-800/90">
+                      Pérdida, ganancia o recomposición sin dietas extremas. Estrategia para adherencia.
+                    </p>
+                  </div>
+                  <div class="group card-elegant hover-lift p-5 sm:p-6 md:p-8">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-full bg-berry-100 ring-1 ring-berry-200 mb-4">
+                      <svg class="h-6 w-6 text-berry-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                      </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-ink-950 group-hover:text-berry-700 transition-colors">Metabólico</h3>
+                    <p class="mt-2 text-base leading-relaxed text-ink-800/90">
+                      Resistencia a la insulina, dislipidemias e hipertensión: hábitos, timing y educación.
+                    </p>
+                  </div>
+                  <div class="group card-elegant hover-lift p-5 sm:p-6 md:p-8">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-full bg-sage-100 ring-1 ring-sage-200 mb-4">
+                      <svg class="h-6 w-6 text-sage-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                      </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-ink-950 group-hover:text-sage-700 transition-colors">Digestivo</h3>
+                    <p class="mt-2 text-base leading-relaxed text-ink-800/90">
+                      Guía alimentaria y registro de síntomas para identificar detonantes con orden y calma.
+                    </p>
+                  </div>
+                  <div class="group card-elegant hover-lift p-5 sm:p-6 md:p-8">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-full bg-cream-100 ring-1 ring-cream-200 mb-4">
+                      <svg class="h-6 w-6 text-cream-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                      </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-ink-950 group-hover:text-cream-700 transition-colors">Deportivo</h3>
+                    <p class="mt-2 text-base leading-relaxed text-ink-800/90">
+                      Rendimiento y recuperación: proteína, energía y estructura para tu entrenamiento real.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="rounded-3xl bg-gradient-to-br from-sand-50 to-sand-100 p-5 ring-1 ring-ink-950/10 shadow-subtle sm:p-6 md:p-8">
+                  <div class="flex items-center gap-3 mb-6">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-full bg-leaf-600/10">
+                      <svg class="h-5 w-5 text-leaf-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                      </svg>
+                    </div>
+                    <p class="text-base font-semibold text-ink-950">Todo incluye</p>
+                  </div>
+                  <ul class="mt-4 grid gap-3 text-base text-ink-800/90 sm:grid-cols-2">
+                    <li class="flex items-center gap-3">
+                      <span class="h-2 w-2 rounded-full bg-leaf-600 flex-shrink-0"></span>
+                      Evaluación de hábitos y estilo de vida
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span class="h-2 w-2 rounded-full bg-leaf-600 flex-shrink-0"></span>
+                      Metas por etapas realistas
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span class="h-2 w-2 rounded-full bg-leaf-600 flex-shrink-0"></span>
+                      Plan flexible y adaptable
+                    </li>
+                    <li class="flex items-center gap-3">
+                      <span class="h-2 w-2 rounded-full bg-leaf-600 flex-shrink-0"></span>
+                      Guía de porciones personalizada
+                    </li>
+                  </ul>
+                  <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                    <div>
+                      <p class="text-sm text-ink-700/80" data-env-text="CLINIC_LOCATION">
+                        Presencial en consultorio · En línea por videollamada
+                      </p>
+                      <p class="text-xs text-ink-600/70 mt-1">Horarios flexibles · Primera consulta sin compromiso</p>
+                    </div>
+                    <a
+                      class="btn-premium-primary group"
+                      data-env-href="BOOKING_URL"
+                      href="#contacto"
+                    >
+                      <span>Agendar ahora</span>
+                      <svg class="ml-2 h-4 w-4 transition-transform duration-250 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proceso" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+        <div class="grid gap-12 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-4">
+            <h2 class="font-display text-3xl font-[650] tracking-tightish text-ink-950 sm:text-4xl">
+              Proceso de consulta
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-ink-900/80">
+              Un flujo simple, sin complicarte. Lo importante es sostenerlo.
+            </p>
+          </div>
+
+          <div class="md:col-span-8">
+            <div class="space-y-8">
+              <div class="flex items-start gap-4 border-t border-ink-950/10 pt-6">
+                <div class="mt-1 flex h-9 w-9 items-center justify-center rounded-full bg-ink-950 text-sm font-semibold text-sand-50">
+                  1
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Evaluación</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Antecedentes, estilo de vida, horarios, actividad física y relación con la comida.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 border-t border-ink-950/10 pt-6">
+                <div class="mt-1 flex h-9 w-9 items-center justify-center rounded-full bg-ink-950 text-sm font-semibold text-sand-50">
+                  2
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Plan inicial</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Estructura de comidas, porciones, opciones y estrategias para tus puntos difíciles.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 border-t border-ink-950/10 pt-6">
+                <div class="mt-1 flex h-9 w-9 items-center justify-center rounded-full bg-ink-950 text-sm font-semibold text-sand-50">
+                  3
+                </div>
+                <div>
+                  <h3 class="text-base font-semibold text-ink-950">Seguimiento</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-ink-900/75">
+                    Ajustes según resultados, adherencia y objetivos. Reforzamos hábitos y educación.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-10 rounded-3xl bg-ink-950 px-7 py-8 text-sand-50 shadow-soft">
+              <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+                <div class="max-w-xl">
+                  <p class="text-xs font-medium text-sand-50/70">Una regla de oro</p>
+                  <p class="mt-2 font-display text-2xl font-[650] tracking-tightish">
+                    Tu plan debe caber en tu semana, no al revés.
+                  </p>
+                  <p class="mt-3 text-sm leading-relaxed text-sand-50/80">
+                    Si algo no se sostiene, lo simplificamos: menos fricción, más consistencia.
+                  </p>
+                </div>
+                <a
+                  class="inline-flex items-center justify-center rounded-full bg-sand-50 px-5 py-2.5 text-sm font-semibold text-ink-950 transition hover:bg-sand-100"
+                  data-env-href="WHATSAPP_URL"
+                  href="#contacto"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Hacer una pregunta
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-sand-100/70">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+          <div class="grid gap-10 md:grid-cols-12 md:items-start">
+            <div class="md:col-span-5">
+              <h2 class="font-display text-3xl font-[650] tracking-tightish text-ink-950 sm:text-4xl">
+                Lo que suelen sentir mis pacientes
+              </h2>
+              <p class="mt-4 text-base leading-relaxed text-ink-900/80">
+                Resultados distintos, pero un patrón común: claridad, estructura y menos ruido mental.
+              </p>
+            </div>
+
+            <div class="md:col-span-7">
+              <div class="space-y-8 border-t border-ink-950/10 pt-6 md:border-t-0 md:border-l md:pt-0 md:pl-10">
+                <div>
+                  <p class="text-sm leading-relaxed text-ink-900/80">
+                    “Por primera vez entendí cómo armar mis comidas sin depender de una lista. Me siento más en control.”
+                  </p>
+                  <p class="mt-3 text-xs font-medium text-ink-900/60">Paciente · Control de peso</p>
+                </div>
+                <div>
+                  <p class="text-sm leading-relaxed text-ink-900/80">
+                    “El seguimiento me ayudó a sostenerlo. Ajustamos sin culpa y sin sentir que ‘fallé’.”
+                  </p>
+                  <p class="mt-3 text-xs font-medium text-ink-900/60">Paciente · Metabólico</p>
+                </div>
+                <div>
+                  <p class="text-sm leading-relaxed text-ink-900/80">
+                    “Me gustó que todo fue práctico. Aprendí qué hacer en semanas complicadas.”
+                  </p>
+                  <p class="mt-3 text-xs font-medium text-ink-900/60">Paciente · Hábitos</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 md:py-20">
+        <div class="grid gap-10 md:grid-cols-12 md:items-start">
+          <div class="md:col-span-4">
+            <h2 class="font-display text-3xl font-[650] tracking-tightish text-ink-950 sm:text-4xl">Preguntas</h2>
+            <p class="mt-4 text-base leading-relaxed text-ink-900/80">
+              Respuestas rápidas para que llegues con tranquilidad.
+            </p>
+          </div>
+          <div class="md:col-span-8">
+            <div class="space-y-6">
+              <details class="group border-t border-ink-950/10 py-5">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                  <span class="text-sm font-semibold text-ink-950">¿Necesito llevar dieta estricta?</span>
+                  <span class="text-ink-900/60 transition group-open:rotate-45">+</span>
+                </summary>
+                <p class="mt-3 text-sm leading-relaxed text-ink-900/75">
+                  No. Buscamos estructura y consistencia. Ajustamos porciones y elecciones, sin prohibiciones inútiles.
+                </p>
+              </details>
+              <details class="group border-t border-ink-950/10 py-5">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                  <span class="text-sm font-semibold text-ink-950">¿Cada cuánto son las consultas?</span>
+                  <span class="text-ink-900/60 transition group-open:rotate-45">+</span>
+                </summary>
+                <p class="mt-3 text-sm leading-relaxed text-ink-900/75">
+                  Depende de tu objetivo. Lo común es cada 2 a 4 semanas al inicio y después espaciamos.
+                </p>
+              </details>
+              <details class="group border-t border-b border-ink-950/10 py-5">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                  <span class="text-sm font-semibold text-ink-950">¿Puedo comer fuera / antojos?</span>
+                  <span class="text-ink-900/60 transition group-open:rotate-45">+</span>
+                </summary>
+                <p class="mt-3 text-sm leading-relaxed text-ink-900/75">
+                  Sí. Te doy estrategias concretas para restaurantes, eventos y semanas difíciles para que no “se rompa”
+                  el plan.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="relative overflow-hidden bg-gradient-to-br from-ink-950 via-ink-900 to-leaf-900 text-sand-50">
+        <div class="grain absolute inset-0 opacity-[0.08]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(70%_45%_at_18%_20%,rgba(177,89,128,0.22),transparent_55%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(70%_45%_at_80%_60%,rgba(195,154,88,0.18),transparent_55%)]"></div>
+
+        <div class="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16 md:py-24">
+          <div class="grid gap-12 md:grid-cols-12 md:items-end">
+            <div class="md:col-span-7">
+              <div class="mb-8">
+                <h2 class="font-display text-3xl font-[650] tracking-tighter sm:text-5xl lg:text-6xl">
+                  Agenda tu consulta
+                </h2>
+                <p class="mt-3 max-w-prose text-base leading-relaxed text-sand-50/90 sm:mt-4 sm:text-lg">
+                  Escríbeme y te comparto horarios, ubicación y paquetes. Si prefieres, agenda directo en el calendario.
+                </p>
+              </div>
+
+              <div class="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:gap-4">
+                <a
+                  class="btn-premium-primary group w-full bg-leaf-600 hover:bg-leaf-700 text-sand-50 sm:w-auto"
+                  data-env-href="WHATSAPP_URL"
+                  target="_blank"
+                  rel="noreferrer"
+                  href="#"
+                >
+                  <svg class="mr-3 h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.04 22l5.25-1.38c1.45.79 3.08 1.21 4.75 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2.04 12.04 2zM12 18.5c-1.4 0-2.75-.45-3.88-1.28l-2.8.74.75-2.73c-.91-1.08-1.42-2.44-1.42-3.83 0-3.85 3.15-7 7-7s7 3.15 7 7-3.15 7-7 7z"/>
+                  </svg>
+                  <span>Escríbeme por WhatsApp</span>
+                </a>
+                <a
+                  class="btn-premium-secondary group w-full bg-sand-50/10 hover:bg-sand-50/20 text-sand-50 ring-sand-50/20 sm:w-auto"
+                  data-env-href="BOOKING_URL"
+                  href="#"
+                >
+                  <svg class="mr-3 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                  </svg>
+                  <span>Agendar en línea</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="md:col-span-5">
+              <div class="space-y-5 rounded-3xl bg-sand-50/5 p-5 ring-1 ring-sand-50/15 backdrop-blur-md sm:space-y-6 sm:p-8">
+                <div class="group">
+                  <p class="text-sm font-medium text-sand-50/70 uppercase tracking-wider">Correo electrónico</p>
+                  <a
+                    class="mt-2 block break-all text-base font-semibold text-sand-50 underline-offset-4 transition-colors hover:underline sm:text-lg"
+                    data-env-href="EMAIL_MAILTO"
+                    data-env-text="EMAIL"
+                    href="#"
+                  >
+                    correo@ejemplo.com
+                  </a>
+                </div>
+                <div class="group">
+                  <p class="text-sm font-medium text-sand-50/70 uppercase tracking-wider">Ubicación</p>
+                  <p class="mt-2 text-lg font-semibold text-sand-50" data-env-text="ADDRESS">
+                    Consultorio · Tu ciudad
+                  </p>
+                  <p class="text-sm text-sand-50/70 mt-1">Atención presencial y en línea</p>
+                </div>
+                <div class="group">
+                  <p class="text-sm font-medium text-sand-50/70 uppercase tracking-wider">Sígueme</p>
+                  <a
+                    class="mt-2 inline-flex items-center gap-3 text-lg font-semibold text-sand-50 underline-offset-4 hover:underline transition-colors"
+                    data-env-href="INSTAGRAM_URL"
+                    href="#"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    <span>Instagram</span>
+                    <span class="text-sand-50/60">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="mt-16 flex flex-col gap-4 border-t border-sand-50/10 pt-8 text-sm text-sand-50/70 sm:flex-row sm:items-center sm:justify-between">
+            <div class="flex items-center gap-3">
+              <div class="flex h-8 w-8 items-center justify-center rounded-full bg-leaf-600/20">
+                <span class="font-display text-xs font-[650] text-leaf-300">SC</span>
+              </div>
+              <p>
+                <span data-env-text="NUTRI_NAME">Sara Cortés Hernández</span>
+                <span class="text-sand-50/60">· Nutrióloga clínica</span>
+              </p>
+            </div>
+            <p class="text-sand-50/60">© <span id="year"></span> · Todos los derechos reservados</p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
